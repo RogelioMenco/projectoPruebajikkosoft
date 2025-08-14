@@ -77,10 +77,11 @@ projectoPruebajikkosoft/
 ├─ tsconfig.node.json
 └─ vite.config.ts
 ```
-## 📸 Capturas
+## 📸 Captura
 
-### 🏠 Home
-![Home](./public/HomaJikkosoft.png)
+### 🏠 Dashboard
+![Home](public/DashboardPruebaTecnicaJikkosoft.png)
+
 
 ## 💡 Autor
 **Rogelio Menco Benavides**  
